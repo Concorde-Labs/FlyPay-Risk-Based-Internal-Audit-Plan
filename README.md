@@ -60,9 +60,10 @@ Applicability of the proposed criteria is subject to validation during engagemen
 
 ## Project Deliverables
 
-- [Annual Internal Audit Plan Workbook](./FlyPay_Annual_Internal_Audit_Plan.xlsx) – Audit universe, risk assessment, prioritization, annual audit plan, 12-month schedule, resource allocation, RACI matrix and plan governance.
-- [Internal Audit Planning Report](./FlyPay_Internal_Audit_Report.pdf) – Detailed assessment methodology, audit prioritization rationale, resource requirements, governance arrangements and management recommendations.
-- [Management Presentation](./FlyPay_Management_Presentation.pdf) – Executive-level summary of risk exposures, proposed audit engagements, audit criteria, resource allocation and management decisions required.
+- [Annual Internal Audit Plan – Excel Workbook](./FlyPay%20Annual%20Internal%20Audit%20Plan.xlsx)
+- [Internal Audit Planning Report – PDF](./FLYPAY_Internal_Audit_Report.pdf)
+- [Management Presentation – PDF](./FlyPay_Management_Presentation.pdf)
+
 
 ## Skills Demonstrated
 
